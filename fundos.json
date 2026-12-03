@@ -50,6 +50,16 @@
     "inicio": 30
   },
   "1220863741210656858": {
+    "url": "https://raw.githubusercontent.com/Lukvi/rpg-fundos/main/fundos/1220863741210656858-1796323613797.gif",
+    "dim": 0.6,
+    "blur": 0,
+    "zoom": 1,
+    "x": 50,
+    "y": 50,
+    "fade": 100,
+    "inicio": 30
+  },
+  "1220864076738068642": {
     "dim": 0.6,
     "blur": 0,
     "zoom": 1,
@@ -57,6 +67,6 @@
     "y": 50,
     "fade": 100,
     "inicio": 30,
-    "url": "https://raw.githubusercontent.com/Lukvi/rpg-fundos/main/fundos/1220863741210656858-1796323613797.gif"
+    "url": "https://raw.githubusercontent.com/Lukvi/rpg-fundos/main/fundos/1220864076738068642-1796323623282.gif"
   }
 }
